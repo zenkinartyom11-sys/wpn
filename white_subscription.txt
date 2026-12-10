@@ -1,18 +1,9 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-09 20:42 UTC
+#updated: 2026-12-10 09:27 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-hysteria2://gf1:gfhysteria2024@185.156.44.99:443?sni=vk.com#1123 | 🇷🇴 Romania | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | TG: @YoutubeUnBlockRu | 6117KB/s | YT 3.1MB/s
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=vk.com#2802 | 🇨🇳 HongKong | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 4260KB/s | YT 2.8MB/s
-vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@212.192.14.70:7443?type=grpc&security=reality&fp=firefox&pbk=yah9c4-NRe5ZS6Zc_orshFNggIWeErGE0ZwYsJae5GI&sid=9c0cb03c&sni=ibm.com&mode=gun&serviceName=grpc#3257 | 🇷🇺 Russia | 🏳️ CIDR-Hostkey | VLESS | TG: @YoutubeUnBlockRu | 2686KB/s | YT 3.0MB/s
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=vk.com&obfs=salamander&obfs-password=HysteriaHowdy#0488 | 🇳🇱 Netherlands | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | TG: @YoutubeUnBlockRu | 4441KB/s | YT 2.5MB/s
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=vk.com#1739 | 🇨🇳 HongKong | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 3048KB/s | YT 2.2MB/s
-vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&sni=vk.ru#3548 | 🇳🇱 Netherlands | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 6563KB/s | YT 1.6MB/s
-vless://e51d9af1-3624-4659-8bcd-ccec5dbb9c1b@212.233.122.241:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=wFKeoKPvWFvkKLnJ2E7qcNfF2UbZdOru_MjZjRUffFA&sid=616e3630f94bab80&sni=212.233.122.241.sslip.io#2279 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu | 4024KB/s | YT 0.9MB/s
-vless://ae9dc139-1208-4c31-a029-855f4c0ed296@o1gl-ru.russai.studio:8443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=oLtJwwmYeeaUrjsehicWWPBs9Be9WLAVicIP7E8tllY&sid=573472fc0ea59a96&sni=eda.yandex.ru#1075 | 🌐 Unknown | 🏳️ SNI-Yandex | VLESS | TG: @YoutubeUnBlockRu | 3947KB/s | YT 0.9MB/s
-hysteria2://gf1:gfhysteria2024@66.94.121.46:443?sni=vk.com#2857 | 🇺🇸 USA | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | TG: @YoutubeUnBlockRu | 1144KB/s | YT 0.8MB/s
-hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?sni=vk.com#3332 | 🇰🇷 South Korea | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | TG: @YoutubeUnBlockRu | 3009KB/s | YT 0.6MB/s
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&sni=passport.yandex.ru#0070 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 831KB/s | YT 0.3MB/s
-vless://06285b43-b428-4512-9e49-715154406d4a@188.225.33.242:9443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&sni=smotrim.ru#0428 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu | 295KB/s | YT 0.3MB/s
-vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM&sid=4e61dc657dc27e0a&sni=dzen.ru#1281 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | 🏳️ SNI-DZEN | VLESS | TG: @YoutubeUnBlockRu | 286KB/s | YT 0.3MB/s
-vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?type=tcp&security=reality&fp=chrome&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&sid=67ece882d65d0f1a&sni=m.vk.com#2684 | 🇫🇮 Finland | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 56KB/s | YT 0.0MB/s
+vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&sni=vk.ru#2608 | 🇳🇱 Netherlands | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 4735KB/s | YT 1.2MB/s
+vless://6a251a93-8eee-43b5-92ed-ecadedcfd0a8@213.165.39.134:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s&sid=6f3332a09b0ab6d1&sni=platform-api.max.ru#0313 | 🇳🇱 Netherlands | 🏳️ SNI-MAX | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 3604KB/s | YT 0.9MB/s
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vk.com#2168 | 🌐 Unknown | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 525KB/s | YT 1.8MB/s
+vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&sni=passport.yandex.ru#0059 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 262KB/s | YT 0.9MB/s
+vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?type=tcp&security=reality&fp=random&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&sid=67ece882d65d0f1a&sni=m.vk.com#1418 | 🇫🇮 Finland | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 50KB/s | YT 0.1MB/s
