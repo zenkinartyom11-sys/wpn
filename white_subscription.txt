@@ -1,15 +1,11 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-13 02:47 UTC
+#updated: 2026-12-13 17:28 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-hysteria2://gf1:gfhysteria2024@66.94.121.46:443?sni=vk.com#1494 | 🇺🇸 USA | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | TG: @YoutubeUnBlockRu | 4614KB/s | YT 5.0MB/s
-vless://d8b6dc58-0be7-499f-a297-df485454ee83@192.153.57.136:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=p4Uj-M6ZjmBRb3-r-jGFamSfJTcxHSSaJhwmBGI_z1c&sid=b932b20c0bfd34b5&sni=stats.vk-portal.net#1811 | 🇳🇱 Netherlands | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 4433KB/s | YT 1.3MB/s
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&sni=passport.yandex.ru#0042 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 3639KB/s | YT 1.1MB/s
-vless://6a251a93-8eee-43b5-92ed-ecadedcfd0a8@213.165.39.134:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s&sid=6f3332a09b0ab6d1&sni=platform-api.max.ru#1717 | 🇳🇱 Netherlands | 🏳️ SNI-MAX | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 4411KB/s | YT 1.0MB/s
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?sni=www.godotengine.org&security=tls&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0321 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 671KB/s | YT 1.3MB/s
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&hop_interval=10#0682 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 661KB/s | YT 1.6MB/s
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org#0061 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 626KB/s | YT 1.6MB/s
-vless://9a97725d-12f6-4b67-9153-37d7130799f7@177.1.187.228:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs&sni=partners.gosuslugi.ru#1535 | 🇩🇪 Germany | 🏳️ SNI-Gosuslugi | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 522KB/s | YT 0.7MB/s
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vk.com#1510 | 🌐 Unknown | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 515KB/s | YT 1.5MB/s
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=vk.com"#0069 | 🇨🇳 HongKong | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 437KB/s | YT 1.2MB/s
-vless://9a97725d-12f6-4b67-9153-37d7130799f7@mwfghjklsd.proxyaether.online:8443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs&sni=partners.gosuslugi.ru#1099 | 🌐 Unknown | 🏳️ SNI-Gosuslugi | VLESS | TG: @YoutubeUnBlockRu | 406KB/s | YT 0.9MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&hop_interval=10#0801 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 4360KB/s | YT 1.4MB/s
+vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&sni=passport.yandex.ru#0053 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 1358KB/s | YT 1.2MB/s
+hysteria2://gf1:gfhysteria2024@66.94.121.46:443?sni=vk.com#1746 | 🇺🇸 USA | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | TG: @YoutubeUnBlockRu | 998KB/s | YT 0.9MB/s
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vk.com#1765 | 🌐 Unknown | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 460KB/s | YT 1.4MB/s
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=vk.com"#0085 | 🇨🇳 HongKong | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 398KB/s | YT 1.2MB/s
+vless://529c133c-46ff-4a47-ac8d-cdef2b300fb5@45.10.219.17:443?type=grpc&security=reality&fp=qq&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&sid=50&sni=teamviewer.com&serviceName=ads.x5.ru#0857 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu | 87KB/s | YT 0.0MB/s
+vless://529c133c-46ff-4a47-ac8d-cdef2b300fb5@test-bridge.tlsov.pro:443?type=grpc&security=reality&fp=qq&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&sid=50&sni=teamviewer.com&serviceName=ads.x5.ru#0977 | 🌐 Unknown | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu | 12KB/s | YT 0.0MB/s
