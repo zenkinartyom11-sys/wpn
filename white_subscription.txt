@@ -1,11 +1,7 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-13 17:28 UTC
+#updated: 2026-12-14 07:44 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&hop_interval=10#0801 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 4360KB/s | YT 1.4MB/s
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&sni=passport.yandex.ru#0053 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 1358KB/s | YT 1.2MB/s
-hysteria2://gf1:gfhysteria2024@66.94.121.46:443?sni=vk.com#1746 | 🇺🇸 USA | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | TG: @YoutubeUnBlockRu | 998KB/s | YT 0.9MB/s
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vk.com#1765 | 🌐 Unknown | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 460KB/s | YT 1.4MB/s
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=vk.com"#0085 | 🇨🇳 HongKong | 🏳️ SNI-VK | HYSTERIA2 | TG: @YoutubeUnBlockRu | 398KB/s | YT 1.2MB/s
-vless://529c133c-46ff-4a47-ac8d-cdef2b300fb5@45.10.219.17:443?type=grpc&security=reality&fp=qq&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&sid=50&sni=teamviewer.com&serviceName=ads.x5.ru#0857 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu | 87KB/s | YT 0.0MB/s
-vless://529c133c-46ff-4a47-ac8d-cdef2b300fb5@test-bridge.tlsov.pro:443?type=grpc&security=reality&fp=qq&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&sid=50&sni=teamviewer.com&serviceName=ads.x5.ru#0977 | 🌐 Unknown | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu | 12KB/s | YT 0.0MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org#0044 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 3516KB/s | YT 1.9MB/s
+vless://d8b6dc58-0be7-499f-a297-df485454ee83@192.153.57.136:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=p4Uj-M6ZjmBRb3-r-jGFamSfJTcxHSSaJhwmBGI_z1c&sid=b932b20c0bfd34b5&sni=stats.vk-portal.net#0770 | 🇳🇱 Netherlands | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 4996KB/s | YT 1.3MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0776 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 3509KB/s | YT 1.1MB/s
