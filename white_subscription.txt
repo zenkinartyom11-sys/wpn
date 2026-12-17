@@ -1,8 +1,8 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-16 21:40 UTC
+#updated: 2026-12-17 02:17 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org#0049 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 4074KB/s | YT 1.3MB/s
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0974 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 2158KB/s | YT 0.9MB/s
-vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#1108 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 774KB/s | YT 2.3MB/s
-vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568&sni=www.wildberries.ru#1240 | 🇷🇺 Russia | 🏳️ SNI-Wildberries | VLESS | TG: @YoutubeUnBlockRu | 3397KB/s | YT 0.4MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org#0043 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 7631KB/s | YT 2.7MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0676 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 5726KB/s | YT 1.8MB/s
+vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#0830 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 1379KB/s | YT 5.5MB/s
+vless://f13e6c02-b466-4ff5-a374-b10fd906236d@188.225.27.89:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw&sid=02c3c84909d66ef9&sni=spot.dataconflux.org#1097 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu | 437KB/s | YT 1.1MB/s
