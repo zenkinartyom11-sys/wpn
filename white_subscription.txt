@@ -1,8 +1,10 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-17 02:17 UTC
+#updated: 2026-12-17 09:39 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org#0043 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 7631KB/s | YT 2.7MB/s
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0676 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 5726KB/s | YT 1.8MB/s
-vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#0830 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 1379KB/s | YT 5.5MB/s
-vless://f13e6c02-b466-4ff5-a374-b10fd906236d@188.225.27.89:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw&sid=02c3c84909d66ef9&sni=spot.dataconflux.org#1097 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu | 437KB/s | YT 1.1MB/s
+vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#0935 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 16370KB/s | YT 3.8MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?sni=www.godotengine.org&security=tls&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0256 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 1160KB/s | YT 1.4MB/s
+vless://f13e6c02-b466-4ff5-a374-b10fd906236d@188.225.27.89:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw&sid=02c3c84909d66ef9&sni=spot.dataconflux.org#1249 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu | 3814KB/s | YT 1.0MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org#0047 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 2520KB/s | YT 0.6MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0762 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 581KB/s | YT 0.3MB/s
+vless://50957a74-9a09-472a-bb65-44a15e25c7e6@89.208.84.48:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=safari&pbk=sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE&sid=d9acffe686dcc63c&sni=fi.plenka-archive.com#0844 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu | 74KB/s | YT 0.0MB/s
