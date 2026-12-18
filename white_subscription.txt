@@ -1,7 +1,7 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-17 21:09 UTC
+#updated: 2026-12-18 01:26 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#0217 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 25115KB/s | YT 5.5MB/s
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?sni=www.godotengine.org&security=tls&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0484 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 1895KB/s | YT 0.4MB/s
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0512 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | TG: @YoutubeUnBlockRu | 1904KB/s | YT 0.4MB/s
+vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#0154 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 17306KB/s | YT 3.8MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0343 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | 🔐 Stable | TG: @YoutubeUnBlockRu | 6904KB/s | YT 3.5MB/s
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#0118 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | HYSTERIA2 | 🔐 Stable | TG: @YoutubeUnBlockRu | 5772KB/s | YT 2.7MB/s
