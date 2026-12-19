@@ -1,6 +1,5 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-19 04:59 UTC
+#updated: 2026-12-19 10:40 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#0202 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 28078KB/s | YT 5.1MB/s
-vless://e03ff313-d29a-4fb2-8fae-4461617524f4@78.159.245.97:2096?type=grpc&security=reality&fp=safari&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sni=id.vk.com&mode=gun&serviceName=vless-grpc-reality#0332 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 7KB/s | YT 0.0MB/s
+vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&sni=www.ya.ru#0219 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu | 9640KB/s | YT 2.3MB/s
