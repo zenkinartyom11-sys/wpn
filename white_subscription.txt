@@ -1,5 +1,6 @@
 #profile-title: Белый список (РКН)
-#updated: 2026-12-24 17:40 UTC
+#updated: 2026-12-26 02:55 UTC
 #verified: xray+204+telegram-web+content+speed+google-cdn
 
-hysteria2://40ee5fb3-dff2-42ae-9655-0928c3239ead@46.8.210.117:18241?sni=work.sywl2live.us#0553 | 🇷🇺 Russia | 🏳️ CIDR-Kontel | HYSTERIA2 | TG: @YoutubeUnBlockRu | 196KB/s | YT 0.1MB/s
+hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@46.8.210.180:44445?sni=althys.superbuba.top&security=tls&fp=chrome#0702 | 🇷🇺 Russia | 🏳️ CIDR-Kontel | HYSTERIA2 | TG: @YoutubeUnBlockRu | 242KB/s | YT 0.3MB/s
+hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top#0989 | 🌐 Unknown | 🏳️ CIDR-Kontel | HYSTERIA2 | TG: @YoutubeUnBlockRu | 164KB/s | YT 1.0MB/s
